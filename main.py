@@ -5,7 +5,7 @@ import json
 import traceback
 import os
 from io import StringIO
-from typing import List
+from typing import List, Dict
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
