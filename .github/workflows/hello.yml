@@ -1,0 +1,12 @@
+name: Hello World Action
+
+on:
+  workflow_dispatch:   # Adds a manual "Run workflow" button
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 24f2006510@ds.study.iitm.ac.in
+        run: echo "Hello, World! This action belongs to 24f2006510@ds.study.iitm.ac.in"
